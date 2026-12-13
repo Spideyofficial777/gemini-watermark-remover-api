@@ -54,3 +54,6 @@ Thumbs.db
 .history/
 .idea/
 .vscode/
+
+# Local API key store (hashed keys)
+data/
